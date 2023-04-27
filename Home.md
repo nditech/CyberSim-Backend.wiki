@@ -16,6 +16,7 @@ You can find:
 * Socket communication handling in `src/socketio.js`.
 * REST API endpoint handling in `src/app.js`.
 * DB migrations and seeds inside the `data` folder.
+> Migrating new content into the game should be done using the [Airtable template](https://airtable.com/appV6LxzRJtxUmJ5r/tblyhgYWL2dEatcch/viw7E8WHwsONZ4Ex7?blocks=hide) via the [migration page](https://cybersim.demcloud.org/migrate). There is a built-in debugger to ensure new game content fits the database schema.
 
 
 
