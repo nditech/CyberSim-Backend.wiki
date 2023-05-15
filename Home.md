@@ -12,7 +12,7 @@ Main application logic and database related dependencies you should look into be
 
 You can find:
 * DB related requests and mutations inside the `src/models` folder.
-> For example, define the starting budget in `src/models/game.js` like we did with this [pull request](https://github.com/nditech/CyberSim-Backend/pull/31/files)
+> You can define the starting budget and polling percentage in `src/models/game.js` like we did with this [pull request](https://github.com/nditech/CyberSim-Backend/pull/31/files). For polling percentage, you need to add a decimal to the number (i.e. "55.0").
 * Socket communication handling in `src/socketio.js`.
 * REST API endpoint handling in `src/app.js`.
 * DB migrations and seeds inside the `data` folder.
